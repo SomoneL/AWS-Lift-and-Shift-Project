@@ -6,8 +6,6 @@ Lift-and-Shift: Migrating a Legacy LAMP App to AWS EC2
 
 Rehosting a company's legacy website onto AWS by rebuilding the full LAMP stack (Linux, Apache, MySQL, PHP) on a single EC2 instance and deploying WordPress on top of it.
 
-## Architecture Diagram <img width="2400" height="1256" alt="project1-architecture-linkedin" src="https://github.com/user-attachments/assets/e1331014-1b82-4537-a157-3a53c6c6e085" />
-
 
 ---
 
